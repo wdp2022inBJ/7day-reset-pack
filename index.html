@@ -1,0 +1,322 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>7澶╁洖姝ｈ建閲嶅惎鍖?/title>
+<style>
+:root{--bg:#f8f3eb;--paper:#fffdf8;--ink:#202020;--muted:#706761;--line:#d8cec3;--soft:#ffe7e1;--coral:#e9857c}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#fbf6ee,#f5eee5);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink)}
+.app{max-width:460px;margin:0 auto;padding:0 14px 90px}
+.top{position:sticky;top:0;background:rgba(248,243,235,.92);backdrop-filter:blur(14px);padding:12px 0;border-bottom:1px solid var(--line);z-index:9}
+.brand{display:flex;gap:10px;align-items:center}
+.logo{width:42px;height:42px;border:1.5px solid #222;border-radius:14px;background:#fffdf8;display:grid;place-items:center;box-shadow:4px 4px 0 var(--soft)}
+h1{font-size:17px;margin:0}.sub{font-size:11px;color:var(--muted)}
+.page{display:none}.page.active{display:block}
+.hero{margin:16px 0;padding:24px 20px;border:1.5px solid #222;background:var(--paper);border-radius:28px;box-shadow:0 18px 48px rgba(68,50,38,.12)}
+.label{display:inline-block;border:1px solid #222;background:var(--soft);padding:8px 12px;font-family:Georgia,serif;font-size:13px;margin-bottom:14px}
+.hero h2{font-family:serif;font-size:30px;line-height:1.1;margin:0 0 12px}
+.hero p,.note{font-size:14px;line-height:1.85;color:var(--muted)}
+button{border:0;background:#222;color:#fff;border-radius:999px;padding:12px 16px;font-weight:800}
+.btn2{background:#fffdf8;color:#222;border:1px solid #222}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.title{display:flex;justify-content:space-between;align-items:end;margin:24px 4px 10px}
+.title h3{font-family:serif;margin:0;font-size:18px}.title span{font-size:12px;color:var(--muted)}
+.card{background:rgba(255,253,248,.96);border:1px solid var(--line);border-radius:22px;padding:15px;margin-bottom:12px;box-shadow:0 10px 28px rgba(68,50,38,.08)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.tile{min-height:126px;cursor:pointer}.tile b{font-family:Georgia,serif;font-size:28px}.tile h4{font-size:15px;margin:8px 0 6px}.tile p{font-size:12px;line-height:1.55;color:var(--muted)}
+.quote{border-left:4px solid var(--coral);background:#fff8f0;padding:13px 14px;border-radius:15px;font-family:"Kaiti SC","STKaiti",serif;font-size:16px;line-height:1.75;margin:12px 0}
+.course{display:none;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+.open .course{display:block}
+.head{display:flex;gap:12px;cursor:pointer}.num{width:48px;height:48px;border-radius:16px;background:var(--soft);border:1px solid var(--line);display:grid;place-items:center;font-family:Georgia,serif;font-weight:900;color:#9b4f48;flex:0 0 48px}
+.head h4{margin:0 0 5px;font-size:17px}.head p{font-size:12px;color:var(--muted);margin:0;line-height:1.55}
+article{font-size:15.5px;line-height:2.05;white-space:pre-line}
+.tag{font-size:11px;color:#9b4f48;background:var(--soft);border:1px solid #f1d2cc;padding:5px 8px;border-radius:999px;font-weight:700;display:inline-block;margin:4px 4px 0 0}
+pre{white-space:pre-wrap;font:14px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#fffefa;border:1px dashed var(--line);border-radius:16px;padding:13px;color:#3f3935}
+.nav{position:fixed;left:50%;bottom:0;transform:translateX(-50%);max-width:460px;width:100%;display:grid;grid-template-columns:repeat(5,1fr);gap:5px;padding:8px 10px 10px;background:rgba(255,253,248,.94);border-top:1px solid var(--line)}
+.nav a{text-decoration:none;color:#887d77;display:grid;place-items:center;gap:2px;padding:7px 0;border-radius:16px;font-size:10px}
+.nav b{font-size:18px}.nav a.active{background:var(--soft);color:#9b4f48;font-weight:900}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+  <div class="brand">
+    <div class="logo">馃尫</div>
+    <div>
+      <h1>7澶╁洖姝ｈ建閲嶅惎鍖?/h1>
+      <div class="sub">璇剧▼ / 鐭ヨ瘑 / 宸ュ叿 / 绂忓埄</div>
+    </div>
+  </div>
+</header>
+
+<section id="home" class="page active">
+  <div class="hero">
+    <div class="label">Delivery Page</div>
+    <h2>鍚冨浜嗐€佸仠涓嬩簡銆佹憜鐑備簡锛屼篃鍙互鍥炴潵銆?/h2>
+    <p>涓€涓粰鍙嶅鍑忚剛澶辫触濂崇敓鐨?7 澶╁洖姝ｈ建绯荤粺锛氭杩庨〉銆? 澶?mini course銆佸僵铔嬨€佺煡璇嗗崱銆佸伐鍏峰崱鍜岀簿閫夐璋便€?/p>
+    <div class="row">
+      <button onclick="go('course')">寮€濮嬭绋?/button>
+      <button class="btn2" onclick="go('bonus')">鐪嬬簿閫夐璋?/button>
+    </div>
+  </div>
+
+  <div class="title"><h3>浜や粯鍐呭</h3><span>4 涓叆鍙?/span></div>
+  <div class="grid">
+    <div class="card tile" onclick="go('course')"><b>馃尭</b><h4>7day-mini Course</h4><p>娆㈣繋椤?+ Day1-7 + 褰╄泲</p></div>
+    <div class="card tile" onclick="go('knowledge')"><b>馃儚</b><h4>7鏃ョ煡璇嗗崱</h4><p>鏃ュ父澶嶄範鐢ㄨ鐭ュ崱</p></div>
+    <div class="card tile" onclick="go('tools')"><b>馃О</b><h4>7鏃ュ伐鍏峰崱</h4><p>鍙埅鍥句繚瀛樼殑瀹炴搷鍗?/p></div>
+    <div class="card tile" onclick="go('bonus')"><b>馃嵄</b><h4>绂忓埄锛氱簿閫夐璋?/h4><p>涓嶇煡閬撳悆浠€涔堟椂闂溂閫?/p></div>
+  </div>
+
+  <div class="title"><h3>绂忓埄锛氱簿閫夐璋?/h3><span>涓婚〉灞曠ず</span></div>
+  <div id="homeRecipes"></div>
+</section>
+
+<section id="course" class="page">
+  <div class="title"><h3>馃尭 7day-mini Course</h3><span>娆㈣繋椤?+ 7澶?+ 褰╄泲</span></div>
+  <div class="row" style="margin-bottom:12px">
+    <button onclick="expandAll()">灞曞紑鍏ㄩ儴</button>
+    <button class="btn2" onclick="collapseAll()">鏀惰捣鍏ㄩ儴</button>
+  </div>
+  <div id="courseList"></div>
+</section>
+
+<section id="knowledge" class="page">
+  <div class="title"><h3>馃巵 7鏃ョ煡璇嗗崱</h3><span>澶嶄範鍗＄墖</span></div>
+  <div class="grid" id="knowledgeList"></div>
+</section>
+
+<section id="tools" class="page">
+  <div class="title"><h3>馃巵 7鏃ュ伐鍏峰崱</h3><span>瀹炴搷妯℃澘</span></div>
+  <div id="toolList"></div>
+</section>
+
+<section id="bonus" class="page">
+  <div class="title"><h3>馃嵄 绂忓埄锛氱簿閫夐璋?/h3><span>闂溂閫?/span></div>
+  <div id="recipeList"></div>
+</section>
+
+<nav class="nav">
+  <a class="active" data-page="home" onclick="go('home')"><b>馃彔</b><span>棣栭〉</span></a>
+  <a data-page="course" onclick="go('course')"><b>馃尭</b><span>璇剧▼</span></a>
+  <a data-page="knowledge" onclick="go('knowledge')"><b>馃儚</b><span>鐭ヨ瘑</span></a>
+  <a data-page="tools" onclick="go('tools')"><b>馃О</b><span>宸ュ叿</span></a>
+  <a data-page="bonus" onclick="go('bonus')"><b>馃嵄</b><span>绂忓埄</span></a>
+</nav>
+</div>
+
+<script>
+const course=[
+["娆㈣繋椤碉綔寮€濮嬪墠鍏堣杩欎竴椤?,"WELCOME","3鍒嗛挓",`娆㈣繋鏉ュ埌銆?澶╁洖姝ｈ建閲嶅惎鍖呫€嬨€?
+
+杩欎笉鏄竴涓€滆浣犲彉寰楁洿鐙犫€濈殑鍑忚剛璇剧▼锛屼篃涓嶆槸涓€涓姹備綘浠庢槑澶╁紑濮嬪畬缇庢墽琛岀殑鎸戞垬钀ャ€?
+
+瀹冩洿鍍忎竴涓緢灏忕殑鍥炴杞ㄧ郴缁燂細褰撲綘鍚冨浜嗐€佸仠涓嬩簡銆佸埛鍓ф憜鐑備簡銆佷笉鎯宠繍鍔ㄤ簡銆佽寰楄嚜宸卞張澶辫触浜嗭紝瀹冧笉浼氱户缁獋浣狅紝鑰屾槸甯綘鎵惧埌涓嬩竴姝ユ渶灏忓姩浣溿€?
+
+浣犳帴涓嬫潵浼氱湅鍒板洓绫诲唴瀹癸細
+
+绗竴绫伙細7澶?Mini Course銆?
+姣忓ぉ涓€鑺傚皬璇撅紝甯綘鐞嗚В鑷繁涓轰粈涔堜細鍙嶅澶辫触锛屼互鍙婃€庝箞浠庘€滆嚜璐ｂ€旇ˉ鍋库€旀憜鐑傗€濈殑寰幆閲屽嚭鏉ャ€?
+
+绗簩绫伙細7鏃ョ煡璇嗗崱銆?
+瀹冧滑閫傚悎鏃ュ父澶嶄範銆備綘涓嶆兂璇婚暱鏂囨椂锛屽氨鐪嬬煡璇嗗崱锛屾妸褰撳ぉ鏈€閲嶈鐨勮鐭ラ噸鏂版崱璧锋潵銆?
+
+绗笁绫伙細7鏃ュ伐鍏峰崱銆?
+瀹冧滑鏄彲浠ョ洿鎺ョ敤鐨勮〃鏍煎拰娓呭崟锛屾瘮濡備笁椁愭ā鏉裤€?2灏忔椂绐楀彛杩借釜琛ㄣ€佷笁闂硶蹇€熷崱銆佺孩榛勭豢鑷鏃ヨ鏈€?
+
+绗洓绫伙細绂忓埄銆?
+杩欓噷鏀剧簿閫夐璋憋紝甯綘鍦ㄢ€滄垜涓嶇煡閬撳悆浠€涔堚€濈殑鏃跺€欙紝鐩存帴闂溂閫夈€?
+
+姣忓ぉ鍙仛涓変欢浜嬶細璇讳竴鑺傝绋嬶紝鐪嬩竴寮犵煡璇嗗崱锛岀敤涓€寮犲伐鍏峰崱銆?
+
+浣犱笉闇€瑕佷竴娆℃€х湅瀹岋紝涔熶笉闇€瑕佷竴娆℃€у彉濂姐€備綘鍙渶瑕佹瘡澶╁洖鏉ヤ竴鐐圭偣銆俙,"鎱竴鐐癸紝鎵嶆槸鐪熸鐨勫揩銆?],
+["Day 1锝滃仠姝㈠鎶?,"MINI COURSE","8-12鍒嗛挓",`浠婂ぉ鐨勭涓€浠朵簨锛屼笉鏄埗瀹氫竴涓洿鐙犵殑璁″垝锛岃€屾槸鍏堝仠姝㈠鎶楄嚜宸便€?
+
+寰堝浜轰竴璇粹€滄垜瑕侀噸鏂板噺鑲モ€濓紝鑴戝瓙閲屽嚭鐜扮殑涓嶆槸鐓ч【鑷繁锛岃€屾槸鎯╃綒鑷繁锛氭槑澶╁紑濮嬫垜涓€瀹氫笉鑳戒贡鍚冿紝鏄庡ぉ寮€濮嬫垜蹇呴』杩愬姩锛屾垜涓嶈兘鍐嶈繖鏍峰簾涓嬪幓浜嗐€?
+
+杩欎簺璇濆惉璧锋潵鍍忚嚜寰嬶紝鍏跺疄寰堝鏄撴妸浣犳帹鍥炲け璐ュ惊鐜€?
+
+鍥犱负褰撲綘涓€杈规兂鏀瑰彉锛屼竴杈归獋鑷繁锛屼綘鐨勮韩浣撳拰澶ц剳鎺ユ敹鍒扮殑涓嶆槸鈥滄垜瑕佸彉濂解€濓紝鑰屾槸鈥滄垜鐜板湪寰堝嵄闄┾€濄€傚帇鍔涗竴涓婃潵锛屼汉灏辨洿鎯抽€冮伩锛屾洿鎯冲悆楂樼硸楂樿剛锛屾洿鎯冲埛鍓э紝鏇翠笉鎯冲姩銆?
+
+鎵€浠?Day 1 鐨勬牳蹇冧笉鏄€滅珛鍒诲彉鑷緥鈥濓紝鑰屾槸鍏堟妸鎴樹簤鍋滀笅鏉ャ€?
+
+浣犺鎶婅繖鍙ヨ瘽璁颁綇锛氫綘涓嶆槸澶辫触浜嗭紝浣犲彧鏄帀绾夸簡銆?
+
+澶辫触锛屾槸瀵逛汉鐨勫鍒ゃ€傛帀绾匡紝鏄鐘舵€佺殑鎻忚堪銆?
+
+涓€涓汉鎺夌嚎浜嗭紝鍙互閲嶆柊杩炰笂銆傜湡姝ｉ€傚悎鏅€氫汉鐨勭郴缁燂紝涓嶅簲璇ュ亣璁句綘姘歌繙瀹岀編锛岃€屽簲璇ュ厑璁镐綘鎺夌嚎锛屼篃鍏佽浣犲洖鏉ャ€?
+
+浠婂ぉ浣犱笉闇€瑕佸仛寰堝浜嬨€備綘鍙渶瑕佸仛涓€涓緢灏忕殑鍔ㄤ綔锛屼綔涓衡€滄垜鍥炴潵浜嗏€濈殑璇佹嵁銆傚彲浠ユ槸鍠濅竴鏉按锛屽彲浠ユ槸鎶婂鍗栫洅鏀舵帀锛屽彲浠ユ槸娲椾釜鑴革紝鍙互鏄崲涓€韬。鏈嶃€?
+
+杩欎釜鍔ㄤ綔涓嶉渶瑕佸帀瀹筹紝瀹冪殑鎰忎箟涓嶆槸绔嬪埢璁╀綘鐦︼紝鑰屾槸鍛婅瘔澶ц剳锛氭垜娌℃湁褰诲簳鏀惧純锛屾垜杩樿兘鍥炴潵銆俙,"浠婂ぉ涓嶇敤璇佹槑浣犲緢鑷緥锛屽彧闇€瑕佽瘉鏄庯細浣犺繕鎰挎剰鍥炴潵銆?],
+["Day 2锝滈噸寤哄畨鍏ㄦ劅","MINI COURSE","8-12鍒嗛挓",`寰堝浜轰互涓哄噺鑴傚け璐ワ紝鏄洜涓鸿嚜宸辨剰蹇楀姏宸€?
+
+浣嗗鍙嶅澶辫触鐨勪汉鏉ヨ锛岀湡姝ｇ殑闂甯稿父涓嶆槸鎰忓織鍔涳紝鑰屾槸韬綋闀挎湡澶勫湪涓嶅畨鍏ㄧ殑鐘舵€侀噷銆?
+
+鍚冨緱蹇藉蹇藉皯锛屾槰澶╁悆澶氫粖澶╂儵缃氭€у皯鍚冿紝鐧藉ぉ纭墰鏅氫笂宕╂簝锛岀潯涓嶅ソ锛屽帇鍔涘ぇ锛岄潬椋熺墿鍜岀煭鍓ф斁鏉俱€?
+
+韬綋涓嶆槸鍙惉浣犲槾涓婅浠€涔堬紝瀹冧細鏍规嵁浣犵殑琛屼负鍒ゆ柇鐜瀹変笉瀹夊叏銆?
+
+褰撲綘缁忓父灏戝悆銆佽ˉ鍋裤€佺啲澶溿€佸帇鍔涘ぇ锛岃韩浣撲細浠ヤ负鈥滅伯椋熶笉绋冲畾鈥濃€滅幆澧冨嵄闄┾€濄€備簬鏄畠浼氭洿鎯冲偍瀛樿兘閲忥紝鏇存兂瑕侀珮鐑噺椋熺墿锛屾洿涓嶆兂娑堣€椼€?
+
+Day 2 涓嶈姹備綘鏇寸嫚锛岃€屾槸瑕佹眰浣犵粰韬綋涓€涓ǔ瀹氫俊鍙凤細鎴戜笉鏄鎯╃綒浣狅紝鎴戞槸瑕佺収椤句綘銆?
+
+浠婂ぉ鏈€閲嶈鐨勫姩浣滄槸锛氬悆涓€椤挎甯搁キ銆?
+
+姝ｅ父楗笉鏄畬缇庨キ锛屼笉鏄按鐓彍锛屼笉鏄棤纰虫按銆傛甯搁キ鏄細鏈変富椋燂紝鏈夎泲鐧借川锛屾湁钄彍锛屽悆鍒拌垝鏈嶏紝涓嶆拺涔熶笉楗裤€?
+
+濡傛灉浣犳槰澶╁悆澶氫簡锛屼粖澶╀篃涓嶈鎯╃綒鎬у皯鍚冦€傜湡姝ｉ暱鏈熺殑鏀瑰彉锛屼笉鏄潬浣犱竴鐩村帇鍒惰韩浣擄紝鑰屾槸璁╄韩浣撴効鎰忓拰浣犲悎浣溿€俙,"韬綋涓嶆槸浣犵殑鏁屼汉锛屽畠鍙槸澶箙娌℃湁鎰熷埌瀹夊叏銆?],
+["Day 3锝滈タ涓嶄竴瀹氭槸楗?,"MINI COURSE","8-12鍒嗛挓",`浠婂ぉ鎴戜滑瑕佸鐞嗕竴涓緢鍏抽敭鐨勯棶棰橈細鎴戞兂鍚冧笢瑗挎椂锛屽埌搴曟槸鐪熺殑楗匡紝杩樻槸鎯呯华鎯冲悆锛?
+
+寰堝浜轰細鎶娾€滄兂鍚冣€濈洿鎺ョ悊瑙ｆ垚鈥滄垜鍙堥浜嗏€濃€滄垜鍙堟病鎺у埗浣忊€濄€備絾鎯冲悆涓滆タ涓嶄竴瀹氭槸鍢撮锛屽畠鍙兘鏄韩浣撲俊鍙凤紝涔熷彲鑳芥槸鎯呯华淇″彿銆?
+
+鎵€浠ヤ粖澶╀笉鎬ョ潃鎺у埗锛屼篃涓嶆€ョ潃蹇嶃€傛垜浠厛缁冧範鐪嬭銆?
+
+绗竴闂細鎴戜笂娆″悆涓滆タ鏄嚑灏忔椂鍓嶏紵
+濡傛灉涓嶅埌 3 灏忔椂锛屽緢澶氭椂鍊欎笉鏄湡楗匡紝鑰屾槸鎯呯华銆佷範鎯垨鍒烘縺銆?
+濡傛灉 3-4 灏忔椂锛屽彲浠ュ啀绛夌瓑锛屼篃鍙互瑙傚療韬綋銆?
+濡傛灉瓒呰繃 5 灏忔椂锛屽緢鍙兘鏄湡鐨勯タ锛岃鍚冨氨鍚冦€?
+
+绗簩闂細鎴戠幇鍦ㄧ殑鎯呯华鏄粈涔堬紵
+鐒﹁檻銆佹棤鑱娿€佸鐙€佹劋鎬掋€佺柌鎯€侀夯鏈ㄣ€佸紑蹇冿紝閮藉彲鑳借浣犳兂鍚冦€?
+
+绗笁闂細濡傛灉涓嶅悆锛屾垜鐪熸闇€瑕佺殑鏄粈涔堬紵
+鐒﹁檻鑳屽悗鍙兘闇€瑕佹帉鎺ф劅銆傛棤鑱婅儗鍚庡彲鑳介渶瑕佸埡婵€銆傚鐙儗鍚庡彲鑳介渶瑕佽繛鎺ャ€傜柌鎯儗鍚庡彲鑳介渶瑕佷紤鎭€?
+
+浣犱笉闇€瑕佷竴娆″氨鍒ゆ柇鍑嗙‘銆傚彧瑕佷綘寮€濮嬮棶锛屽氨宸茬粡浠庤嚜鍔ㄥ弽搴旈噷閫€鍑烘潵浜嗐€俙,"涓嶆槸鎺у埗鑷繁锛屾槸鍏堢湅瑙佽嚜宸便€?],
+["Day 4锝滆嚜鍔ㄥ寲鑳滆繃鎰忓織鍔?,"MINI COURSE","8-12鍒嗛挓",`寰堝浜轰互涓虹ǔ瀹氶潬鎰忓織鍔涖€?
+
+浣嗙湡姝ｇǔ瀹氱殑浜猴紝寰€寰€涓嶆槸姣忓ぉ閮藉緢鏈夋剰蹇楀姏锛岃€屾槸鎻愬墠璁捐濂戒簡绯荤粺銆?
+
+浣庤兘閲忕殑鏃跺€欙紝浜烘槸寰堥毦鍋氬鏉傚喅绛栫殑銆備綘瓒婄疮锛岃秺瀹规槗閫夋嫨鏈€鐪佸姏銆佹渶蹇畨鎱扮殑涓滆タ銆傛瘮濡傜偣澶栧崠銆佸枬濂惰尪銆佸埛鐭墽銆佽汉涓嬩笉鍔ㄣ€?
+
+鎵€浠ヤ綘涓嶈兘鎶婃墍鏈夊笇鏈涢兘鍘嬪湪鈥滃埌鏃跺€欐垜涓€瀹氳兘鎺у埗浣忊€濅笂銆?
+
+Day 4 鐨勯噸鐐规槸锛氬皯鍋氬喅瀹氥€?
+
+浣犺璁捐 3 涓嚜鍔ㄥ寲锛?
+
+绗竴涓嚜鍔ㄥ寲锛氬浐瀹氭棭椁愩€傛棭椁愪笉瑕佹瘡澶╅噸鏂版兂锛屽彧闇€瑕佸噯澶?2-3 涓浐瀹氱粍鍚堬紝杞潃鍚冦€?
+
+绗簩涓嚜鍔ㄥ寲锛氬浐瀹氱獥鍙ｃ€傛瘮濡傞粯璁ゆ櫄 8 鐐瑰埌鏃?8 鐐广€傚畠涓嶆槸鑺傞锛岃€屾槸缁欒韩浣撲竴涓ǔ瀹氳妭寰嬨€?
+
+绗笁涓嚜鍔ㄥ寲锛氬浐瀹氭儏缁浛浠ｈ涓恒€傜劍铏戞椂鍋氫竴浠?5 鍒嗛挓灏忎簨锛屾棤鑱婃椂鍑洪棬璧?10 鍒嗛挓锛屽鐙椂缁欐湅鍙嬪彂娑堟伅銆?
+
+绯荤粺锛屾槸娓╂煍鐗堣嚜寰嬨€傚畠涓嶆槸閫间綘锛岃€屾槸鍦ㄤ綘鐘舵€佸樊鐨勬椂鍊欙紝鎻愬墠鏇夸綘閾哄ソ璺€俙,"绯荤粺锛屾槸娓╂煍鐗堣嚜寰嬨€?],
+["Day 5锝滅孩榛勭豢鐏鐩?,"MINI COURSE","8-12鍒嗛挓",`寰堝浜哄仛璁″垝鏃讹紝鍙厑璁歌嚜宸变竴绉嶇姸鎬侊細缁跨伅銆備篃灏辨槸浠婂ぉ寰堥『銆佺姸鎬佸緢濂姐€佸叏閮ㄥ畬鎴愩€?
+
+浣嗙幇瀹為噷锛屼綘涓嶅彲鑳芥瘡澶╅兘鏄豢鐏€備綘浼氭湁榛勭伅锛屼篃浼氭湁绾㈢伅銆?
+
+濡傛灉浣犵殑绯荤粺鍙兘鍦ㄧ豢鐏椂杩愯浆锛岄偅瀹冨氨涓嶆槸绋冲畾绯荤粺銆傜湡姝ｅソ鐨勭郴缁燂紝瑕佽兘鎺ヤ綇榛勭伅鍜岀孩鐏€?
+
+缁跨伅锛屾槸 80 鍒嗕互涓娿€傛棭椁愬悆浜嗭紝绐楀彛瀹堜綇浜嗭紝涓夐棶娉曚篃鐢ㄤ簡銆傜豢鐏棩浣犱笉闇€瑕佸姞鐮侊紝鍙缁х画銆?
+
+榛勭伅锛屾槸 20-60 鍒嗐€傚彧鍋氬埌 1-2 涓紝鎴栬€呮劅瑙夊緢鍚冨姏銆傞粍鐏棩鏈€閲嶈鐨勪笉鏄矗鎬嚜宸憋紝鑰屾槸闄嶄綆鏍囧噯銆?
+
+绾㈢伅锛屾槸宕╂簝浜嗐€傛瘮濡傛毚椋熴€佹斁寮冨康澶村緢寮恒€佽繛缁袱澶╅粍鐏€傜孩鐏棩涓嶆槸澶辫触锛岃€屾槸绯荤粺鍦ㄦ彁閱掍綘锛氱幇鍦ㄨ礋鑽峰お楂樹簡銆傛槑澶╁彧淇濈暀鏃╅锛屽叾浠栭殢鎰忋€?
+
+澶嶇洏涓嶆槸涓轰簡璇佹槑浣犲摢閲屼笉濂斤紝鑰屾槸涓轰簡鐪嬭绯荤粺鍝噷闇€瑕侀檷浣庨毦搴︺€俙,"澶嶇洏涓嶆槸璇勫垽锛屾槸鏍″噯銆?],
+["Day 6锝滃埆鍙湅浣撻噸","MINI COURSE","8-12鍒嗛挓",`寰堝浜哄垽鏂噺鑴傛湁娌℃湁鐢紝鍙湅浣撻噸绉ゃ€?
+
+浣撻噸闄嶄簡锛屽氨瑙夊緱鑷繁鎴愬姛銆備綋閲嶆病闄嶏紝灏辫寰楄嚜宸卞け璐ャ€?
+
+浣嗕綋閲嶅彧鏄粨鏋滐紝涓嶆槸鍏ㄩ儴杩囩▼銆傚挨鍏舵槸鍒氬紑濮嬮噸鍚椂锛岀湡姝ｇ殑鏀瑰彉甯稿父鍏堝嚭鐜板湪鎰熷彈閲岋紝鑰屼笉鏄暟瀛椾笂銆?
+
+浣犲彲鑳戒細鍙戠幇锛氭棭涓婅捣搴婂鏄撲簡涓€鐐癸紝涓嬪崍 3 鐐逛笉鍐嶉偅涔堝穿婧冿紝鏅氫笂涓嶅啀鎬绘兂鍚冧笢瑗匡紝鍚冮ケ鍚庡彲浠ュ仠涓嬫潵锛屽悆瀹岄キ鍚庝笉鍐嶉偅涔堣嚜璐ｏ紝瀵归鐗╃殑鐒﹁檻灏戜簡涓€鐐癸紝鐫″緱鏇寸ǔ浜嗭紝鎺掍究鏇磋寰嬩簡锛屾効鎰忓嚭闂ㄤ簡銆?
+
+杩欎簺閮芥槸杩涘害銆?
+
+Day 6 瑕佸仛鐨勬槸闈炰綋閲嶈繘搴﹁拷韪€備綘瑕佷粠 8 涓淮搴︾湅鑷繁锛氳兘閲忋€侀ゥ楗裤€佹儏缁€佺潯鐪犮€佽韩浣撱€佹秷鍖栥€佸績鐞嗐€佺敓鍛藉姏銆?
+
+姣忓懆鍕鹃€変竴娆°€傚彧瑕佹湁 3 涓互涓婂彉鍖栵紝灏辫鏄庤韩浣撳湪鍥炲簲銆俙,"鐪熸鐨勬敼鍙橈紝鍦ㄦ劅鍙楅噷锛屼笉鍦ㄤ綋閲嶇Г涓娿€?],
+["Day 7锝滀笅涓€姝ユ€庝箞璧?,"MINI COURSE","8-12鍒嗛挓",`鏉ュ埌 Day 7锛屼綘涓嶉渶瑕佺珛鍒诲姞鐮併€?
+
+寰堝浜轰竴鐪嬪埌鑷繁鍧氭寔浜嗗嚑澶╋紝灏变細寰堝叴濂嬶紝鐒跺悗椹笂鎯冲崌绾э細鎴戣姣忓ぉ杩愬姩 1 灏忔椂锛屾垜瑕佷弗鏍兼帶绯栵紝鎴戣寮€濮嬫棭璧凤紝鎴戣涓€鍙ｆ皵鎶婃墍鏈夐棶棰樿В鍐炽€?
+
+浣嗗鍙嶅澶辫触鐨勪汉鏉ヨ锛屾渶鍗遍櫓鐨勪笉鏄參锛岃€屾槸绐佺劧鍔犲お澶氥€?
+
+Day 7 鐨勯噸鐐规槸锛氶€夋渶鑳芥寔缁殑璺紝鑰屼笉鏄€夋渶鐙犵殑璺€?
+
+浣犲彲浠ュ厛璇氬疄璇勪及 4 浠朵簨锛氳繃鍘?7 澶╁ぇ澶氭暟鏄粈涔堢伅锛烡ay 6 鍕鹃€変簡鍑犱釜闈炰綋閲嶈繘搴︼紵涓変釜鑷姩鍖栨墽琛屽緱鎬庝箞鏍凤紵濡傛灉缁х画鍋氫笅鍘伙紝鐜板湪鐨勬劅瑙夋槸浠€涔堬紵
+
+鐒跺悗閫夋嫨璺緞锛?
+
+閫夐」 1锛氱户缁笁涓範鎯?6 鍛ㄣ€?
+閫傚悎缁跨伅杈冨銆佽韩浣撴湁鍥炲簲銆佹劅瑙夋湁鏁堢殑浜恒€?
+
+閫夐」 2锛氬惊鐜浜岃疆 7 澶┿€?
+閫傚悎鍒氭壘鍒拌妭濂忥紝浣嗚繕涓嶅绋崇殑浜恒€?
+
+閫夐」 3锛氱淮鎸佹ā寮忥紝鍙繚鐣欐棭椁愩€?
+閫傚悎榛勭伅绾㈢伅杈冨銆佺敓娲绘湁鍙樻晠銆佹劅瑙夊緢鍚冨姏鐨勪汉銆俙,"鎱竴鐐癸紝鍙嶈€岃蛋寰楁洿杩溿€?],
+["褰╄泲锝滄帀绾垮悗 24 灏忔椂鍥炴杞ㄨ剼鏈?,"BONUS","5鍒嗛挓",`濡傛灉浣犳煇涓€澶╁畬鍏ㄦ帀绾夸簡锛岃涓嶈閲嶆柊寮€濮嬮獋鑷繁銆?
+
+鐩存帴鐓х潃杩欎釜 24 灏忔椂鑴氭湰璧帮細
+
+绗竴姝ワ細鍋滄瀹″垽銆?
+瀵硅嚜宸辫锛氭垜鐜板湪鎺夌嚎浜嗭紝浣嗘垜娌℃湁澶辫触銆?
+
+绗簩姝ワ細涓嬩竴椤挎甯稿悆銆?
+涓嶈琛ュ伩鎬у皯鍚冿紝涓嶈璺宠繃涓婚锛屼笉瑕佸彧鍠濆挅鍟°€?
+
+绗笁姝ワ細鍋氫竴涓韩浣撳埛鏂板姩浣溿€?
+娲楁尽銆佹暎姝?5 鍒嗛挓銆佹媺浼?3 鍒嗛挓銆佸埛鐗欍€佹崲琛ｆ湇閮藉彲浠ャ€?
+
+绗洓姝ワ細鍐欎笅瑙﹀彂鐐广€?
+鎴戣繖娆℃帀绾垮彲鑳芥槸鍥犱负锛氶タ銆佺疮銆佸帇鍔涖€佹棤鑱娿€佸灞堛€佺啲澶溿€佺敓鐞嗘湡銆佷俊鎭繃杞姐€?
+
+绗簲姝ワ細鍙仮澶嶄竴涓範鎯€?
+涓嶈涓€涓嬪瓙鎭㈠鍏ㄩ儴銆傚厛鎭㈠鏃╅锛屾垨鑰?12 灏忔椂绐楀彛锛屾垨鑰呬笁闂硶銆?
+
+鎺夌嚎鍚?24 灏忔椂鍐呭洖鏉ワ紝浣犲氨璧簡銆俙,"浣犱笉鏄弽澶嶅け璐ワ紝浣犳槸鍦ㄧ粌涔犲洖鏉ャ€?]
+];
+
+const knowledge=[
+["鍋滄瀵规姉","鍏堝悆澶熶笁椤匡紝涓嶈ˉ鍋匡紝涓嶆儵缃氥€?,"鍚堜綔锛屾瘮瀵规姉鏇存湁鏁堛€?],
+["12灏忔椂绐楀彛","涓嶆槸鑺傞锛屾槸缁欒韩浣撲竴涓ǔ瀹氳妭寰嬨€?,"绋冲畾锛屾瘮瀹岀編鏇撮噸瑕併€?],
+["楗夸笉涓€瀹氭槸楗?,"鍏堥棶鏃堕棿锛屽啀闂儏缁紝鏈€鍚庨棶鐪熸闇€瑕併€?,"涓嶆槸鎺у埗鑷繁锛屾槸鍏堢湅瑙佽嚜宸便€?],
+["鑷姩鍖栬儨杩囨剰蹇楀姏","浣庤兘閲忔椂锛屼笉闈犱复鍦烘剰蹇楀姏锛岄潬鎻愬墠璁捐銆?,"绯荤粺锛屾槸娓╂煍鐗堣嚜寰嬨€?],
+["绾㈤粍缁跨伅澶嶇洏","缁跨伅缁х画锛岄粍鐏檷绾э紝绾㈢伅鍙繚鐣欐棭椁愩€?,"澶嶇洏涓嶆槸璇勫垽锛屾槸鏍″噯銆?],
+["鍒彧鐪嬩綋閲?,"鐪熸鏀瑰彉甯稿厛鍙戠敓鍦ㄨ兘閲忋€佺潯鐪犮€佹儏缁拰鐢熷懡鍔涢噷銆?,"鐪熸鐨勬敼鍙橈紝鍦ㄦ劅鍙楅噷銆?],
+["涓嬩竴姝ユ€庝箞璧?,"涓嶆槸閫夋渶鐙犵殑锛屾槸閫夋渶鑳芥寔缁殑銆?,"鎱竴鐐癸紝鍙嶈€岃蛋寰楁洿杩溿€?],
+["7澶╁洖姝ｈ建搴曞眰閫昏緫","鍋滄瀵规姉 鈫?瀹夊叏鎰?鈫?鐪嬭鎯呯华 鈫?鑷姩鍖?鈫?澶嶇洏鎵樹綇鑷繁銆?,"浣犱笉鏄弽澶嶅け璐ワ紝浣犳槸鍦ㄧ粌涔犲洖鏉ャ€?]
+];
+
+const tools=[
+["馃嵆","Day 1锝滀笁椁愭ā鏉块€熸煡鍗?,"鏃╅涓夐€変竴锛氶浮铔?鐗涘ザ+闈㈠寘/鐜夌背锛涜眴娴?鑼跺彾铔?鍏ㄩ害鍖呭瓙锛涘笇鑵婇吀濂?鍧氭灉銆俓n\n鍗堥姝ｅ父鍚冿細1涓嫵澶磋泲鐧借川 + 1涓嫵澶翠富椋?+ 钄彍銆俓n\n鏅氶姣斿崍椁愬皯涓€鐐癸紝浣嗗繀椤诲悆銆俓n\n浠婂ぉ鐩爣锛氬悆澶燂紝涓嶆槸鍚冨銆?],
+["鈴?,"Day 2锝?2灏忔椂绐楀彛杩借釜琛?,"榛樿绐楀彛锛氭櫄8鐐?鈫?鏃?鐐广€俓n\n绐楀彛鏈熼棿鍙互鍠濈櫧姘淬€佹俯姘淬€佹棤绯栬尪銆侀粦鍜栧暋銆俓n\n鏅氫笂楗夸簡锛氬枬300ml娓╂按锛屽仛5娆℃繁鍛煎惛锛岀瓑10鍒嗛挓銆俓n\n鎵撶牬绐楀彛鈮犲け璐ワ紝鏄庡ぉ缁х画銆?],
+["馃洃","Day 3锝滀笁闂硶蹇€熷崱","鍏堥棶锛歕n1锛変笂娆″悆涓滆タ鏄嚑灏忔椂鍓嶏紵\n2锛夌幇鍦ㄦ儏缁槸浠€涔堬紵\n3锛夊鏋滀笉鍚冿紝鎴戠湡姝ｉ渶瑕佺殑鏄粈涔堬紵\n\n绛?0鍒嗛挓鍐嶅喅瀹氥€傜洰鏍囷細鐪嬭鎯呯华锛屼笉鏄帶鍒舵儏缁€?],
+["鈿欙笍","Day 4锝滀笁涓嚜鍔ㄥ寲璁捐琛?,"璁捐鍥哄畾鏃╅銆佸浐瀹?2灏忔椂绐楀彛銆佸浐瀹氭儏缁浛浠ｈ涓恒€俓n\n灏戝仛鍐冲畾锛岀敤闂归挓鎻愰啋锛岀敤鐜鏆楃ず锛岀敤鎻愬墠鍑嗗鐨勬晳鎬ョ墿璧勬帴浣忎綆鑳介噺鏃跺埢銆?],
+["馃殾","Day 5锝滅孩榛勭豢鑷鏃ヨ鏈?,"缁跨伅锛氱户缁€俓n榛勭伅锛氭槑澶╁彧鍋氭渶瀹规槗鐨?涓€俓n绾㈢伅锛氭槑澶╁彧淇濈暀鏃╅銆俓n\n澶嶇洏涓嶆槸璇勫垽锛屾槸闄嶄綆闅惧害锛岃绯荤粺缁х画璺戜笅鍘汇€?],
+["馃搳","Day 6锝滈潪浣撻噸杩涘害杩借釜琛?,"姣忓懆鐪嬭兘閲忋€侀ゥ楗裤€佹儏缁€佺潯鐪犮€佽韩浣撱€佹秷鍖栥€佸績鐞嗐€佺敓鍛藉姏銆俓n\n3涓互涓婂彉鍖?韬綋鍦ㄥ洖搴斻€俓n\n鐪熸鐨勬敼鍙樺湪鎰熷彈閲岋紝涓嶅湪浣撻噸绉や笂銆?],
+["馃攢","Day 7锝滀笅涓€姝ヨ矾寰勯€夋嫨琛?,"閫夐」1锛氱户缁笁涓範鎯?鍛ㄣ€俓n閫夐」2锛氬惊鐜浜岃疆7澶┿€俓n閫夐」3锛氬彧淇濈暀鏃╅銆俓n\n涓嶆槸閫夋渶鐙犵殑锛屾槸閫夋渶鑳芥寔缁殑銆?]
+];
+
+const recipes=[
+["鎳掍汉鐗?,"鏃╅锝滈浮铔嬬墰濂堕潰鍖?,"楦¤泲2涓?+ 鐗涘ザ250ml + 鍏ㄩ害闈㈠寘1鐗囥€傞€傚悎0鑴戝姏鏃╂櫒銆?],
+["澶栭鐗?,"鏃╅锝滆眴娴嗚尪鍙惰泲缁勫悎","璞嗘祮1鏉?+ 鑼跺彾铔?涓?+ 鍏ㄩ害鍖呭瓙1涓€傞€傚悎澶栭銆?],
+["澶栧崠鍙嬪ソ","鍗堥锝滈粍鐒栭浮绫抽キ","姝ｅ父鍒嗛噺鍚冿紝涓嶈鍘讳富椋熴€傞噸鐐规槸鏈夎倝銆佹湁楗€佹湁鑿溿€?],
+["楂樻弧瓒虫劅","鍗堥锝滈夯杈ｇ儷鍥炴杞ㄧ増","鍔犺倝銆佸姞铔嬨€佸姞鑿溿€佸姞涓婚锛屼笉瑕佸彧鐐硅彍鍙跺瓙銆?],
+["娓╁拰鐗?,"鏅氶锝滅播+铔?灏忚彍","澶栧崠绮?+ 鑼跺彾铔?涓?+ 灏忚彍銆傞€傚悎鏅氫笂娌″姏姘斿仛楗€?],
+["瀹跺涵鐗?,"鏅氶锝滈€熷喕姘撮ズ+闈掕彍","姘撮ズ10涓?+ 闈掕彍銆傛瘮涓嶅悆鏇寸ǔ瀹氾紝涔熸瘮涔卞悆鏇寸渷蹇冦€?]
+];
+
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+function go(id){$$('.page').forEach(p=>p.classList.remove('active'));$('#'+id).classList.add('active');$$('.nav a').forEach(a=>a.classList.toggle('active',a.dataset.page===id));scrollTo(0,0)}
+function expandAll(){$$('.card').forEach(c=>{if(c.querySelector('.course'))c.classList.add('open')})}
+function collapseAll(){$$('.card').forEach(c=>c.classList.remove('open'))}
+
+function render(){
+  $('#courseList').innerHTML=course.map((c,i)=>`<div class="card"><div class="head" onclick="this.parentElement.classList.toggle('open')"><div class="num">${i===0?'馃尭':i===course.length-1?'馃巵':i}</div><div><h4>${c[0]}</h4><p>${c[1]} 路 ${c[2]} 路 绾?${c[3].length} 瀛?/p><span class="tag">${c[1]}</span></div></div><div class="course"><article>${c[3]}</article><div class="quote">鈥?{c[4]}鈥?/div></div></div>`).join('');
+  $('#knowledgeList').innerHTML=knowledge.map((k,i)=>`<div class="card tile"><b>${i+1}</b><h4>${k[0]}</h4><p>${k[1]}</p><div class="quote">${k[2]}</div></div>`).join('');
+  $('#toolList').innerHTML=tools.map(t=>`<div class="card"><div class="head"><div class="num">${t[0]}</div><div><h4>${t[1]}</h4><p>7鏃ュ伐鍏峰崱</p></div></div><pre>${t[2]}</pre></div>`).join('');
+  const recipeHTML=recipes.map(r=>`<div class="card"><span class="tag">${r[0]}</span><h4>${r[1]}</h4><p class="note">${r[2]}</p></div>`).join('');
+  $('#recipeList').innerHTML=recipeHTML;
+  $('#homeRecipes').innerHTML=recipes.slice(0,3).map(r=>`<div class="card"><span class="tag">${r[0]}</span><h4>${r[1]}</h4><p class="note">${r[2]}</p></div>`).join('');
+}
+render();
+</script>
+</body>
+</html>
